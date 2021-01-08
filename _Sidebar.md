@@ -7,7 +7,7 @@
 
 
 [home]: https://github.com/POPE44/FalloutRadio/wiki
-[wint]: 
+[wint]: https://github.com/POPE44/FalloutRadio/wiki/Windows-Installation
 [linuxinst]: https://github.com/myproject/wiki/User-manual
 [dpyvc]: https://github.com/POPE44/FalloutRadio/wiki/Discord.py-Voice
 [musicbot]: https://github.com/myproject/wiki/User-manual
