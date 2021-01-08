@@ -10,4 +10,4 @@
 [wint]: https://github.com/POPE44/FalloutRadio/wiki/Windows-Installation
 [linuxinst]: https://github.com/POPE44/FalloutRadio/wiki/Linux-Installation
 [dpyvc]: https://github.com/POPE44/FalloutRadio/wiki/Discord.py-Voice
-[musicbot]: https://github.com/myproject/wiki/User-manual
+[musicbot]: https://github.com/POPE44/FalloutRadio/wiki/Your-Own-Music-Bot
