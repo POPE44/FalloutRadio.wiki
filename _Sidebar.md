@@ -1,11 +1,13 @@
 # My menu
 * [Home][home]
-* [Windows Installation][techdocs]
-* [Linux Installation][usermanual]
-* [Discord.py Voice][usermanual]
-* [Your Own Music Bot][usermanual]
+* [Windows Installation][wint]
+* [Linux Installation][linuxinst]
+* [Discord.py Voice][dpyvc]
+* [Your Own Music Bot][musicbot]
 
 
 [home]: https://github.com/POPE44/FalloutRadio/wiki
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[wint]: 
+[linuxinst]: https://github.com/myproject/wiki/User-manual
+[dpyvc]: https://github.com/POPE44/FalloutRadio/wiki/Discord.py-Voice
+[musicbot]: https://github.com/myproject/wiki/User-manual
