@@ -9,4 +9,4 @@ This wiki will show: Installation Steps, command usage examples, how to setup yo
 
 
 
-                                 [[https://github.com/POPE44/FalloutRadio/blob/main/Images/logo.png]]
+[[https://github.com/POPE44/FalloutRadio/blob/main/Images/logo.png]]
