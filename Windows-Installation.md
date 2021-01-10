@@ -2,11 +2,14 @@
 The preparation process is quite difficult but very do-able. 
 
 -For the windows installation download the repository as  a zip file and unpack it wherever suits best. 
+\
 -To begin with make sure you have the right libraries installed, to do this run (I did all this through Visual Studio Code)
 
 ```pip(3) -r install requriementsW.txt```
 
-Make sure that ffmpeg and youtube_dl have been installed. Then head over to https://github.com/BtbN/FFmpeg-Builds/releases to grab the latest ffmpeg release. Unzip the file and run all three .exes in the \bin\ folder. Remember the file path of the three .exe files as you'll need to substitute it into the code here ...
+-Make sure that ffmpeg and youtube_dl have been installed. 
+
+-Then head over to https://github.com/BtbN/FFmpeg-Builds/releases to grab the latest ffmpeg release. Unzip the file and run all three .exes in the \bin\ folder. Remember the file path of the three .exe files as you'll need to substitute it into the code here ... (only substitute the ffmpeg.exe file into the path the other two .exes are not needed unless you encounter the error as shown below)
 
 ```exc_path = "D:\\Bot\\ffmpeg\\bin\\ffmpeg.exe"```
 
