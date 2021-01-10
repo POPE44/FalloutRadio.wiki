@@ -1,5 +1,8 @@
 ## Installation Guide Windows
-The preparation process is quite difficult but very do-able. For the windows installation download the repository as  a zip file and unpack it wherever suits best. To begin with make sure you have the right libraries installed, to do this run (I did all this through Visual Studio Code)
+The preparation process is quite difficult but very do-able. 
+
+-For the windows installation download the repository as  a zip file and unpack it wherever suits best. 
+-To begin with make sure you have the right libraries installed, to do this run (I did all this through Visual Studio Code)
 
 ```pip(3) -r install requriementsW.txt```
 
