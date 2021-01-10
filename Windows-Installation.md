@@ -1,19 +1,19 @@
 ## Installation Guide Windows
 The preparation process is quite difficult but very do-able. Note This process will also work if your setting up the music bot normally and not as Fallout Radio. 
 
--For the windows installation download the repository as  a zip file and unpack it wherever suits best. 
-\
--To begin with make sure you have the right libraries installed, to do this run (I did all this through Visual Studio Code)
+- For the windows installation download the repository as  a zip file and unpack it wherever suits best. 
 
+- To begin with make sure you have the right libraries installed, to do this run (I did all this through Visual Studio Code)
+ 
 ```pip(3) -r install requriementsW.txt```
 
--Make sure that ffmpeg and youtube_dl have been installed. 
+- Make sure that ffmpeg and youtube_dl have been installed. 
 
--Then head over to https://github.com/BtbN/FFmpeg-Builds/releases to grab the latest ffmpeg release. Unzip the file and run all three .exes in the \bin\ folder. Remember the file path of the three .exe files as you'll need to substitute it into the code here ... (only substitute the ffmpeg.exe file into the path the other two .exes are not needed unless you encounter the error as shown below)
+- Then head over to https://github.com/BtbN/FFmpeg-Builds/releases to grab the latest ffmpeg release. Unzip the file and run all three .exes in the \bin\ folder. Remember the file path of the three .exe files as you'll need to substitute it into the code here ... (only substitute the ffmpeg.exe file into the path the other two .exes are not needed unless you encounter the error as shown below)
 
 ```exc_path = "D:\\Bot\\ffmpeg\\bin\\ffmpeg.exe"```
 
--The you'll want to get your bots token from the development portal and put it in `client.run("TOKEN")` place. Run the file as a python script adn your Ready!
+- The you'll want to get your bots token from the development portal and put it in `client.run("TOKEN")` place. Run the file as a python script adn your Ready!
 
 # Some Misc Setup Things
 - You'll need to change the file paths of the folders that house the music
