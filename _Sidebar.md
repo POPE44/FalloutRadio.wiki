@@ -1,4 +1,4 @@
-# My menu
+# Fallout Terminal
 * [Home][home]
 * [Windows Installation][wint]
 * [Linux Installation][linuxinst]
