@@ -11,7 +11,7 @@ This wiki will show: Installation Steps, command usage examples, how to setup yo
 
 
 <p float="left">
-  <img src="https://i.ibb.co/9bT8fmg/logo.png" width="450" />
-  <img src="https://i.ibb.co/C8VkFZN/f3f04082a7.jpg" width="520" /> 
+  <img src="https://i.ibb.co/9bT8fmg/logo.png" width="430" />
+  <img src="https://i.ibb.co/C8VkFZN/f3f04082a7.jpg" width="500" /> 
    
 </p>
